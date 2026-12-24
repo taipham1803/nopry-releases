@@ -1,0 +1,55 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>NoPry: check a room for hidden cameras</title>
+<meta name="description" content="NoPry walks you through a hotel room, rental or changing room in five short steps, shows what might be a hidden camera and why, and says plainly what a phone can't find. For iPhone and iPad.">
+<link rel="icon" href="assets/icon.png"><link rel="apple-touch-icon" href="assets/icon.png"><link rel="stylesheet" href="style.css"><meta name="theme-color" content="#0B0D12">
+<link rel="canonical" href="https://taipham1803.github.io/nopry-releases/">
+<meta property="og:type" content="website"><meta property="og:title" content="NoPry: no prying eyes"><meta property="og:description" content="Check a room for hidden cameras in five short steps. It shows you why something stands out, and what it couldn't check."><meta property="og:image" content="https://taipham1803.github.io/nopry-releases/assets/og.jpg"><meta name="twitter:card" content="summary_large_image">
+</head><body>
+<header class="hero" id="room"><canvas aria-hidden="true"></canvas>
+<nav class="top"><a class="brand" href="./">NoPry</a><a class="hide" href="#how">How it works</a><a class="hide" href="#limits">What it can't do</a><a class="hide" href="hotel-room-camera-check.html">Room guide</a><a href="support.html">Help</a></nav>
+<div class="say"><h1 id="big">No <br>prying <br>eyes.</h1><p id="small">NoPry walks you through a room in five short steps and shows you what might be watching.</p><a class="btn" data-store href="#end">Coming to iPhone and iPad</a></div>
+<div class="eyes" id="eyes" aria-hidden="true"></div></header>
+
+<main>
+<section id="film" hidden><div class="wrap"><div class="film"><video id="movie" playsinline muted loop preload="metadata"></video><button class="btn" id="sound" aria-pressed="false">Play with sound</button></div></div></section>
+
+<section id="how"><div class="wrap"><h2>Five steps. One eye shuts at a time.</h2><p class="lead" style="margin-top:22px">You're tired, the room is strange, and you don't know where to start. NoPry does. One thing on the screen at a time, one button to press.</p>
+<div class="steps">
+<article class="step"><div class="pic" data-scene="look"></div><div><span class="num">1</span><h3>Look where cameras like to sit</h3><p>Pick the kind of room and NoPry shows you its usual hiding places: smoke alarms, clocks, chargers, mirrors, air vents. For each one it says <b>what to look for</b> and what to do about it.</p></div></article>
+<article class="step"><div class="pic" data-scene="wifi"></div><div><span class="num">2</span><h3>See who's on the Wi-Fi</h3><p>NoPry asks every device on the Wi-Fi what it is. If something answers like a camera, you see it at the top, <b>with the reason</b>. Not sure which thing it is? Pull a plug and watch which device closes its eye.</p></div></article>
+<article class="step"><div class="pic" data-scene="lens"></div><div><span class="num">3</span><h3>Turn off the lights and catch the lens</h3><p>A lens throws light straight back at you. NoPry blinks the light and draws a ring around dots that <b>stay in one place</b>, the way a lens does. Most shiny screws don't.</p></div></article>
+<article class="step"><div class="pic" data-scene="infrared"></div><div><span class="num">4</span><h3>Look for light you can't see</h3><p>Night cameras shine infrared. Many phones can see it, some can't. A quick test with a TV remote tells you <b>whether yours does</b>, so you never trust a blind camera.</p></div></article>
+<article class="step"><div class="pic" data-scene="bluetooth"></div><div><span class="num">5</span><h3>Listen for glasses, tags and recorders</h3><p>Smart glasses, tracking tags and voice recorders give themselves away over Bluetooth. Walk around: <b>the closer you get, the wider the eye opens</b>.</p></div></article>
+</div></div></section>
+
+<section class="truth" id="limits"><div class="wrap"><h2>No app finds every camera.</h2><p class="lead" style="margin-top:22px">Any app that promises you a safe room is guessing. NoPry never says a room is safe. It tells you what it checked, what to look at again, and what a phone simply can't see.</p>
+<div class="two"><div><h3>It can point out</h3><ul><li><i class="e shut"></i>Cameras on the same Wi-Fi as you</li><li><i class="e shut"></i>Lenses that shine back at your light, from close by and nearly head-on</li><li><i class="e shut"></i>Infrared night lights, if your phone's camera sees them</li><li><i class="e shut"></i>Smart glasses, tracking tags and recorders nearby</li><li><i class="e shut"></i>Wi-Fi names that cheap mini cameras make</li></ul></div>
+<div><h3>It can't see</h3><ul><li><i class="e"></i>Cameras that only record to a memory card, unless you catch the lens</li><li><i class="e"></i>Cameras on another Wi-Fi or a mobile network</li><li><i class="e"></i>Devices on hotel Wi-Fi that hides guests from each other. NoPry tells you when that happens</li><li><i class="e"></i>Anything switched off, or inside a wall</li></ul></div></div>
+<p class="lead" style="margin-top:46px">In December 2026 the Electronic Frontier Foundation <a href="https://www.eff.org/deeplinks/2026/12/we-tested-20-apps-claim-find-hidden-cameras-they-were-confusing-often-unreliable">tested 20 apps that claim to find hidden cameras</a> and couldn't recommend any of them. We built NoPry around the problems they describe. They haven't tested NoPry, and we don't claim they would like it. Judge it by <a href="tests.html">our own measurements</a>, including the bad ones.</p></div></section>
+
+<section><div class="wrap why"><div><h2>Never just “unknown device”.</h2><p class="lead" style="margin-top:22px">Other scanners hand you a list of numbers. NoPry says why something stands out in words you'd use yourself, and what to do next. If it can't tell, it says that too.</p></div>
+<div class="card" role="img" aria-label="Example of a device that looks like a camera, with reasons"><div class="who"><span></span><h3>IPCAM<small>Looks like a camera</small></h3></div><ul><li>It answers the way cheap mini cameras do.</li><li>It offers a live video stream.</li></ul><div class="do"><b>What to do</b>Ask the owner if there's a camera you should know about. To find it, unplug things one by one and watch which device disappears.</div></div></div></section>
+
+<section id="price"><div class="wrap"><h2>Checking a room is free.</h2><p class="lead" style="margin-top:22px">Every step, every Wi-Fi result and every reason. Pro adds NoPry's own eyes to yours. There's no trial that quietly turns into a bill.</p>
+<table><thead><tr><th scope="col"><span style="position:absolute;clip-path:inset(50%)">Feature</span></th><th scope="col">Free</th><th scope="col">Pro</th></tr></thead><tbody>
+<tr><th scope="row">Five-step room check</th><td class="yes">As often as you like</td><td class="yes">As often as you like</td></tr>
+<tr><th scope="row">Wi-Fi results with reasons, unplug and see</th><td class="yes">Everything</td><td class="yes">Plus what's new since last time</td></tr>
+<tr><th scope="row">Lenses and infrared</th><td>Blinking light and dark view, you look yourself</td><td class="yes">Rings around suspicious dots, map of what you've swept</td></tr>
+<tr><th scope="row">Glasses, tags and recorders</th><td>List of what's nearby</td><td class="yes">Hot and cold search</td></tr>
+<tr><th scope="row">Practice, magnet test, Wi-Fi names, “Found something?”</th><td class="yes">Yes</td><td class="yes">Yes</td></tr>
+<tr><th scope="row">Your rooms</th><td>The last 3</td><td class="yes">All of them, with a PDF report</td></tr>
+<tr><th scope="row">Ads</th><td>Yes, never while you check</td><td class="yes">None</td></tr></tbody></table>
+<div class="prices"><div>7-day pass<strong>$4.99</strong><p>For one trip. Ends by itself, nothing to cancel.</p></div><div>Yearly<strong>$14.99</strong><p>Renews each year until you cancel.</p></div><div>Lifetime<strong>$29.99</strong><p>Pay once, yours for good.</p></div></div></div></section>
+
+<section style="padding-top:0"><div class="wrap"><h2 style="margin-bottom:34px">Questions people ask</h2>
+<details><summary>Can a phone really find a hidden camera?</summary><p>Some of them. A camera on the same Wi-Fi usually gives itself away, and a lens shines back when you light it nearly head-on in the dark. A camera that records to a memory card sends no signal at all, so there your eyes and the light are what counts. That's why NoPry has five steps and not one big button.</p></details>
+<details><summary>What happens to my scan results?</summary><p>They stay on your phone. There's no account and no server. The free version shows ads from Google, which may use an advertising ID if you allow it, but nothing a scan finds is ever passed to them.</p></details>
+<details><summary>Does NoPry break into devices?</summary><p>No. It asks devices what they are, the way your phone looks for a printer. It never logs in, never tries passwords, and it hides camera serial numbers, because those could let a stranger watch.</p></details>
+<details><summary>It found something. What now?</summary><p>Get out of its view, take pictures, leave it plugged in, go somewhere you feel safe and call the police. Tell the host or hotel after that, not before. NoPry walks you through it, and there's a <a href="hotel-room-camera-check.html#found">short version here</a>.</p></details>
+<details><summary>Does it work on iPad?</summary><p>Yes, with its own layout. iPads without a light need a flashlight held right beside the camera for the lens step.</p></details>
+<details><summary>Is it on Android?</summary><p>Not yet. iPhone and iPad come first, Android after that.</p></details></div></section>
+
+<section class="end" id="end"><div class="wrap"><h2>Sleep with your eyes shut.<br>Theirs, too.</h2><p class="lead">NoPry is on its way to the App Store for iPhone and iPad.</p><a class="btn" data-store href="hotel-room-camera-check.html">Until then: check a room by hand</a></div></section>
+</main>
+<footer><div class="wrap"><span>NoPry by Tai Pham</span><a href="hotel-room-camera-check.html">Room guide</a><a href="checklist.html">Checklist to print</a><a href="tests.html">Measurements</a><a href="support.html">Help</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div></footer>
+<script type="module" src="app.js"></script></body></html>
